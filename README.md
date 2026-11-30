@@ -1,72 +1,91 @@
 ARTHIQ — AI Business Growth Advisor
 
+ARTHIQ is a business analytics and decision-support application designed to help business owners understand their financial performance, monitor business health, identify potential risks, and make data-driven decisions.
 
+Overview
 
-Turning Business Data into Better Decisions.
+ARTHIQ transforms business financial data into meaningful insights through interactive dashboards, financial analysis, business health scoring, risk assessment, and future forecasting.
 
+The goal is to make business analytics more accessible, understandable, and useful for business owners.
 
+Key Features
 
-ARTHIQ is a business analytics and decision-support platform built using Python and Streamlit. It helps businesses monitor financial performance, analyze historical data, identify potential risks, assess business health and explore future forecasts.
-
-
-
-Features
-
-
-
-\- Business Profile Management
-
-\- Financial Data Management
-
-\- Financial Overview \& Visualization
-
-\- Historical Analysis
-
-\- Future Forecasting
-
-\- Business Risk Monitor
-
-\- Data Validation \& Anomaly Warnings
-
-\- Business Health Assessment
-
-\- KPI Target \& Achievement Monitor
-
-\- AI Business Advisor
-
-
+- Business Dashboard — Central overview of business performance and key metrics.
+- Business Profile — Manage business details and business information.
+- Financial Data Management — Track monthly financial data and business metrics.
+- Financial Overview — Analyze revenue, expenses, profit, and financial performance.
+- Business Risk Analysis — Identify potential business risks and warning indicators.
+- AI Recommendations — Generate insights and actionable business recommendations.
+- Future Forecasting — Explore potential future business performance.
+- Analysis History — Review previous business analyses.
+- Business Health Score — Evaluate overall business health through a scoring system.
 
 Tech Stack
 
+- Python
+- Streamlit
+- Pandas
+- NumPy
+- Plotly
+- SQLite
+- Machine Learning
 
+Project Structure
 
-\- Python
+ARTHIQ/
+│
+├── app.py
+├── Pages/
+│   ├── Dashboard.py
+│   ├── Business_profile.py
+│   ├── Financial.py
+│   ├── Financial_overview.py
+│   ├── Business_risk.py
+│   ├── AI_recommendation.py
+│   ├── Future_forecast.py
+│   ├── Analysis_history.py
+│   └── Business_Healthscore.py
+│
+├── requirements.txt
+├── README.md
+└── .gitignore
 
-\- Streamlit
+Installation & Setup
 
-\- Pandas
+1. Clone the Repository
 
-\- NumPy
+git clone YOUR_GITHUB_REPOSITORY_URL
 
-\- Plotly
+2. Navigate to the Project Folder
 
-\- SQLite
+cd ARTHIQ
 
-\- Machine Learning
+3. Create a Virtual Environment (Recommended)
 
+python -m venv venv
 
+Activate it:
+
+Windows
+
+venv\Scripts\activate
+
+4. Install Dependencies
+
+pip install -r requirements.txt
+
+5. Run the Application
+
+streamlit run app.py
 
 Project Status
 
-
-
-Currently under active development. New features, analytics tools and improvements are being added progressively.
-
-
+ARTHIQ is currently under active development. Features are being improved, tested, and expanded.
 
 Disclaimer
 
+ARTHIQ is a business analytics and decision-support tool. Its insights and forecasts are estimates and should not replace professional financial or business advice.
 
+Author
 
-ARTHIQ provides analytical insights based on the data entered by the user. Forecasts and business assessments are estimates and are not guarantees of future business performance.
-
+Developed as an independent Python and business analytics project.

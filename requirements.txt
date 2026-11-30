@@ -1,0 +1,8 @@
+streamlit- Web app page interface
+pandas- fiancial data processing
+numpy-Numerical calculation
+plotly-interactive graphs
+scikitlearn-Machine learning
+statsmodel- Forecasting and satstical models
+openpyxl-Excel file upload
+matplotlib- Data visualization

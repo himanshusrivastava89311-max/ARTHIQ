@@ -89,3 +89,4 @@ ARTHIQ is a business analytics and decision-support tool. Its insights and forec
 Author
 
 Developed as an independent Python and business analytics project.
+
